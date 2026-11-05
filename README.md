@@ -28,6 +28,15 @@ GPU/HPC workflows. I am also a member of the
 
 ## Selected Open-Source Contributions
 
+- **ABACUS HSE performance** —
+  [#8255](https://github.com/deepmodeling/abacus-develop/pull/8255),
+  [#8256](https://github.com/deepmodeling/abacus-develop/pull/8256),
+  [#8257](https://github.com/deepmodeling/abacus-develop/pull/8257),
+  [#8279](https://github.com/deepmodeling/abacus-develop/pull/8279): Added
+  CPU/CUDA radial-table batching, reused RI integral terms, and improved OpenMP
+  scheduling. In a five-atom CsPbI₃ HSE benchmark including forces and stress,
+  combined GPU optimizations achieved **~8.4× speedup on one V100**; the CPU
+  batching follow-up achieved **~4.2× on four CPU cores**.
 - [CP2K #6338](https://github.com/cp2k/cp2k/pull/6338) - Integrated a fix for
   lost diagonalization settings and added ELPA redistribution checks with MPI
   regression tests.
