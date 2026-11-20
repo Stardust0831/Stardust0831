@@ -37,6 +37,10 @@ GPU/HPC workflows. I am also a member of the
   scheduling. In a five-atom CsPbI₃ HSE benchmark including forces and stress,
   combined GPU optimizations achieved **~8.4× speedup on one V100**; the CPU
   batching follow-up achieved **~4.2× on four CPU cores**.
+- Libxc [!864](https://gitlab.com/libxc/libxc/-/merge_requests/864) and
+  [!865](https://gitlab.com/libxc/libxc/-/merge_requests/865) - Sped up HSE
+  exchange evaluation and improved the numerical stability of meta-GGA exchange
+  near the iso-orbital limit.
 - [CP2K #6338](https://github.com/cp2k/cp2k/pull/6338) - Integrated a fix for
   lost diagonalization settings and added ELPA redistribution checks with MPI
   regression tests.
